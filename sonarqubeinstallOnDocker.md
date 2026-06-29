@@ -3,8 +3,9 @@
 docker pull sonarqube:lts
 ```
 can use following tags as well :-
+```
 sonarqube:community
-
+```
 sonarqube:developer
 
 sonarqube:enterprise
